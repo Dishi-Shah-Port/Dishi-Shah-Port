@@ -24,7 +24,7 @@ I am passionate about exploring data, discovering meaningful insights, and devel
 
 ## 🚀 Featured Projects
 
-- **[Online Shoppers Purchasing Intention Prediction]** — Machine learning classification project with an interactive Streamlit application.
+- **Online Shoppers Purchasing Intention Prediction** — Machine learning classification project with an interactive Streamlit application.
 - **Airport Operations Database** — Relational database project involving flights, passengers, baggage, security, and airport operations.
 - **Machine Learning Internship Projects** — Practical projects covering regression, classification, clustering, and exploratory data analysis.
 - **Chatbot Development** — Worked on chatbot development and web-based conversational applications.
