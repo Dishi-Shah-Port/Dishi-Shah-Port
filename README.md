@@ -44,7 +44,7 @@ Data Science | Machine Learning | Artificial Intelligence | Data Analytics
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** linkedin.com/in/dishi-shah-profile
+- **LinkedIn:** https://www.linkedin.com/in/dishi-shah-profile
 - **GitHub:** https://github.com/Dishi-Shah-Port
 
 ---
